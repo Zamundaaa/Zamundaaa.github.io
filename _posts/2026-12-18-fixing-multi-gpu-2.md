@@ -103,7 +103,7 @@ After other somewhat related refactors[^6] that simplified a few more things for
 
 Instead of a single `ItemRenderer` for everything, the render backend creates one renderer per GPU. For each output, it decides which GPU to render on, and then that `ItemRenderer` is used for that output until compositing is restarted.
 
-This will be the default in Plasma 6.9, to be released in February 2026. Extensive testing in the Plasma 6.9 beta (in January) would be appreciated!
+This will be the default in Plasma 6.9, to be released in February 2027. Extensive testing in the Plasma 6.9 beta (in January) would be appreciated!
 
 If anything goes wrong, or you want to do a comparison, you can set the `KWIN_ENABLE_PER_GPU_RENDERING=0` environment variable to make KWin render everything on the primary GPU again.
 
